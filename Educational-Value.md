@@ -5,11 +5,13 @@
   - EMP?
   - Something flame-powered. Apparently, fire burns at lower temperatures in space.
   - Freeze gun?
+
 # 2) Biology based on reality
   - Slugs: mostly pests (eat up your factories/refinaries/resources). Harmless, but prey to fire/dehydration/freezing.
   - Hammerhead worm (Bipalium): feeds on other worms, releases a paralytic neurotoxin.
   - Something that swarms in a mob, like soldier ants, or bees (once one dies)
   - Spiders, snakes, other fun stuff
+
 # 3) Du'a effects you can ask for
   - personal help (health, temporary speed/power boost)
   - community help (resource mining/manufacturing boost, better/more monster drops)
